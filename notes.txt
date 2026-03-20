@@ -1,0 +1,14 @@
+Git Learning Notes
+Day 1:Introduction to Git
+-->Learned how to initialise Git using git init
+-->Understood how Git tracks files
+Day 2:Basic Commands
+-->git add - Used to staeg changes
+-->git commit - Used to save changes with a message
+-->git status - Used to check current state
+My First Project
+This is my first Git project where I'm learning version control step by step.
+Goals
+-->Learn Git completely
+-->Understand GitHub
+-->Build real projects and upload them
